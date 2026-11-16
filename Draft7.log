@@ -1,0 +1,15 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/rahulgupta/Documents/LTspice/Draft7.net
+Start Time: Mon Nov 16 16:21:19 2026
+solver = Normal
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.042 seconds.
+
+Files loaded:
+/Users/rahulgupta/Documents/LTspice/Draft7.net
+/Users/rahulgupta/Library/Application Support/LTspice/Bottles/ltspice/drive_c/users/crossover/AppData/Local/LTspice/lib/cmp/standard.bjt
+
